@@ -1,8 +1,8 @@
-4vNdSVdZPLj0BuhKoYZ7lcTuNRPWfl0N0isS76GzuPrbjzPhi5x+8KF3cA5p7lVgJFuweDxtBfPZ3Nez8QuIow==
+sfl11SvAKG4RnscwqVCW3TmDgHGnYUnU/Vhlpo4EP40XZAxt4+nQXCbUrP+/ax1HMUDF1hS35eAc3nH3+RKrLw==
 {
   "format": "miaplacidus.catalog/1",
-  "serial": 1,
-  "publishedAt": "2026-12-28T16:41:56Z",
+  "serial": 2,
+  "publishedAt": "2026-12-28T16:53:44Z",
   "stores": [
     "riviera-centro",
     "caribe-juarez",
@@ -182,7 +182,6 @@
         ]
       },
       "prices": {
-        "riviera-centro": "1.00",
         "caribe-juarez": "45.00",
         "caribe-30ave": "45.00",
         "caribe-sanmiguel": "45.00"
