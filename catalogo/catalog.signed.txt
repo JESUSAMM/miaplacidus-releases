@@ -1,0 +1,390 @@
+4vNdSVdZPLj0BuhKoYZ7lcTuNRPWfl0N0isS76GzuPrbjzPhi5x+8KF3cA5p7lVgJFuweDxtBfPZ3Nez8QuIow==
+{
+  "format": "miaplacidus.catalog/1",
+  "serial": 1,
+  "publishedAt": "2026-12-28T16:41:56Z",
+  "stores": [
+    "riviera-centro",
+    "caribe-juarez",
+    "caribe-30ave",
+    "caribe-sanmiguel",
+    "sureste-malecon",
+    "sureste-colonia"
+  ],
+  "categories": [
+    {
+      "code": "pollo",
+      "name": "POLLO",
+      "aliases": {}
+    },
+    {
+      "code": "papas",
+      "name": "PAPAS",
+      "aliases": {}
+    },
+    {
+      "code": "refrescos",
+      "name": "REFRESCOS",
+      "aliases": {
+        "caribe-juarez": [
+          "REFRESCO"
+        ]
+      }
+    },
+    {
+      "code": "extras",
+      "name": "EXTRAS",
+      "aliases": {}
+    }
+  ],
+  "products": [
+    {
+      "code": "pollo",
+      "name": "POLLO",
+      "category": "pollo",
+      "inventoried": true,
+      "parent": null,
+      "proportion": null,
+      "aliases": {},
+      "prices": {
+        "riviera-centro": "200.00",
+        "caribe-juarez": "200.00",
+        "caribe-30ave": "200.00",
+        "caribe-sanmiguel": "200.00",
+        "sureste-malecon": "200.00",
+        "sureste-colonia": "200.00"
+      }
+    },
+    {
+      "code": "medio-pollo",
+      "name": "MEDIO POLLO",
+      "category": "pollo",
+      "inventoried": true,
+      "parent": "pollo",
+      "proportion": "0.50",
+      "aliases": {},
+      "prices": {
+        "riviera-centro": "120.00",
+        "caribe-juarez": "120.00",
+        "caribe-30ave": "120.00",
+        "caribe-sanmiguel": "120.00",
+        "sureste-malecon": "130.00",
+        "sureste-colonia": "130.00"
+      }
+    },
+    {
+      "code": "papa-asada",
+      "name": "PAPA ASADA",
+      "category": "papas",
+      "inventoried": true,
+      "parent": null,
+      "proportion": null,
+      "aliases": {},
+      "prices": {
+        "riviera-centro": "45.00",
+        "caribe-juarez": "35.00",
+        "caribe-30ave": "35.00",
+        "caribe-sanmiguel": "35.00"
+      }
+    },
+    {
+      "code": "sabritas-medianas",
+      "name": "SABRITAS MEDIANAS",
+      "category": "papas",
+      "inventoried": true,
+      "parent": null,
+      "proportion": null,
+      "aliases": {
+        "riviera-centro": [
+          "SABRITAS MEDIANA"
+        ],
+        "caribe-juarez": [
+          "SABRITA MEDIANA"
+        ],
+        "caribe-30ave": [
+          "SABRITA MEDIANA"
+        ],
+        "caribe-sanmiguel": [
+          "SABRITA MEDIANA"
+        ],
+        "sureste-malecon": [
+          "SABRITAS MEDIANAS PAPAS"
+        ],
+        "sureste-colonia": [
+          "SABRITAS MEDIANAS PAPAS"
+        ]
+      },
+      "prices": {
+        "riviera-centro": "50.00",
+        "caribe-juarez": "50.00",
+        "caribe-30ave": "50.00",
+        "caribe-sanmiguel": "50.00",
+        "sureste-malecon": "50.00",
+        "sureste-colonia": "50.00"
+      }
+    },
+    {
+      "code": "sabritas-grandes",
+      "name": "SABRITAS GRANDES",
+      "category": "papas",
+      "inventoried": true,
+      "parent": null,
+      "proportion": null,
+      "aliases": {
+        "caribe-juarez": [
+          "SABRITA GRANDE"
+        ],
+        "caribe-30ave": [
+          "SABRITA GRANDE"
+        ]
+      },
+      "prices": {
+        "riviera-centro": "60.00",
+        "caribe-juarez": "60.00",
+        "caribe-30ave": "60.00",
+        "caribe-sanmiguel": "60.00"
+      }
+    },
+    {
+      "code": "refresco-600",
+      "name": "REFRESCO 600",
+      "category": "refrescos",
+      "inventoried": true,
+      "parent": null,
+      "proportion": null,
+      "aliases": {
+        "sureste-malecon": [
+          "REFRESCOSS"
+        ]
+      },
+      "prices": {
+        "riviera-centro": "35.00",
+        "caribe-juarez": "30.00",
+        "caribe-30ave": "30.00",
+        "caribe-sanmiguel": "30.00",
+        "sureste-malecon": "30.00",
+        "sureste-colonia": "30.00"
+      }
+    },
+    {
+      "code": "refresco-1lt",
+      "name": "REFRESCO 1LT",
+      "category": "refrescos",
+      "inventoried": true,
+      "parent": null,
+      "proportion": null,
+      "aliases": {
+        "caribe-juarez": [
+          "REFESCO 1LT"
+        ],
+        "caribe-sanmiguel": [
+          "REFRESCOS 1LT"
+        ]
+      },
+      "prices": {
+        "riviera-centro": "1.00",
+        "caribe-juarez": "45.00",
+        "caribe-30ave": "45.00",
+        "caribe-sanmiguel": "45.00"
+      }
+    },
+    {
+      "code": "refresco-1-5lt",
+      "name": "REFRESCO 1.5LT",
+      "category": "refrescos",
+      "inventoried": true,
+      "parent": null,
+      "proportion": null,
+      "aliases": {},
+      "prices": {
+        "caribe-juarez": "50.00",
+        "caribe-30ave": "50.00",
+        "caribe-sanmiguel": "50.00"
+      }
+    },
+    {
+      "code": "refresco-2-5lt",
+      "name": "REFRESCO 2.5LT",
+      "category": "refrescos",
+      "inventoried": true,
+      "parent": null,
+      "proportion": null,
+      "aliases": {
+        "caribe-juarez": [
+          "REFESCO 2.5LT"
+        ],
+        "caribe-sanmiguel": [
+          "REFRESCO  2.5LT"
+        ]
+      },
+      "prices": {
+        "caribe-juarez": "60.00",
+        "caribe-30ave": "60.00",
+        "caribe-sanmiguel": "60.00"
+      }
+    },
+    {
+      "code": "refresco-3lt",
+      "name": "REFRESCO 3LT",
+      "category": "refrescos",
+      "inventoried": true,
+      "parent": null,
+      "proportion": null,
+      "aliases": {
+        "sureste-colonia": [
+          "REFRESCO 3 LT"
+        ]
+      },
+      "prices": {
+        "sureste-colonia": "70.00"
+      }
+    },
+    {
+      "code": "agua",
+      "name": "AGUA",
+      "category": "refrescos",
+      "inventoried": true,
+      "parent": null,
+      "proportion": null,
+      "aliases": {},
+      "prices": {
+        "caribe-juarez": "35.00",
+        "caribe-30ave": "35.00",
+        "caribe-sanmiguel": "35.00",
+        "sureste-malecon": "30.00",
+        "sureste-colonia": "30.00"
+      }
+    },
+    {
+      "code": "arroz-extra",
+      "name": "ARROZ EXTRA",
+      "category": "extras",
+      "inventoried": false,
+      "parent": null,
+      "proportion": null,
+      "aliases": {},
+      "prices": {
+        "riviera-centro": "15.00",
+        "caribe-juarez": "10.00",
+        "caribe-30ave": "10.00",
+        "caribe-sanmiguel": "10.00"
+      }
+    },
+    {
+      "code": "gravy-extra",
+      "name": "GRAVY EXTRA",
+      "category": "extras",
+      "inventoried": false,
+      "parent": null,
+      "proportion": null,
+      "aliases": {},
+      "prices": {
+        "riviera-centro": "15.00",
+        "caribe-juarez": "15.00",
+        "caribe-30ave": "15.00",
+        "caribe-sanmiguel": "15.00"
+      }
+    },
+    {
+      "code": "cebolla-extra",
+      "name": "CEBOLLA EXTRA",
+      "category": "extras",
+      "inventoried": false,
+      "parent": null,
+      "proportion": null,
+      "aliases": {},
+      "prices": {
+        "riviera-centro": "15.00",
+        "caribe-juarez": "10.00",
+        "caribe-30ave": "10.00",
+        "caribe-sanmiguel": "10.00",
+        "sureste-malecon": "10.00",
+        "sureste-colonia": "10.00"
+      }
+    },
+    {
+      "code": "habanero-extra",
+      "name": "HABANERO EXTRA",
+      "category": "extras",
+      "inventoried": false,
+      "parent": null,
+      "proportion": null,
+      "aliases": {},
+      "prices": {
+        "riviera-centro": "15.00",
+        "caribe-juarez": "15.00",
+        "caribe-30ave": "15.00",
+        "caribe-sanmiguel": "15.00",
+        "sureste-malecon": "10.00",
+        "sureste-colonia": "10.00"
+      }
+    },
+    {
+      "code": "salsa-extra",
+      "name": "SALSA EXTRA",
+      "category": "extras",
+      "inventoried": false,
+      "parent": null,
+      "proportion": null,
+      "aliases": {},
+      "prices": {
+        "riviera-centro": "15.00",
+        "caribe-juarez": "10.00",
+        "caribe-30ave": "10.00",
+        "caribe-sanmiguel": "10.00",
+        "sureste-malecon": "10.00",
+        "sureste-colonia": "10.00"
+      }
+    },
+    {
+      "code": "tortilla-extra",
+      "name": "TORTILLA EXTRA",
+      "category": "extras",
+      "inventoried": false,
+      "parent": null,
+      "proportion": null,
+      "aliases": {},
+      "prices": {
+        "riviera-centro": "15.00",
+        "caribe-juarez": "10.00",
+        "caribe-30ave": "10.00",
+        "caribe-sanmiguel": "10.00",
+        "sureste-malecon": "10.00",
+        "sureste-colonia": "10.00"
+      }
+    },
+    {
+      "code": "repollo-extra",
+      "name": "REPOLLO EXTRA",
+      "category": "extras",
+      "inventoried": false,
+      "parent": null,
+      "proportion": null,
+      "aliases": {},
+      "prices": {
+        "sureste-malecon": "10.00",
+        "sureste-colonia": "10.00"
+      }
+    }
+  ],
+  "purge": {
+    "riviera-centro": [
+      "*"
+    ],
+    "caribe-juarez": [
+      "*"
+    ],
+    "caribe-30ave": [
+      "*"
+    ],
+    "caribe-sanmiguel": [
+      "*"
+    ],
+    "sureste-malecon": [
+      "*"
+    ],
+    "sureste-colonia": [
+      "*"
+    ]
+  }
+}
